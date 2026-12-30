@@ -16,7 +16,7 @@ Most small companies do not need a law firm to start. They need to know **what A
 |---|----------|--------|
 | 1 | AI inventory — one row per AI tool or system | ✅ v0.1 |
 | 2 | Risk classification worksheet — EU AI Act tiers | ✅ v0.1 |
-| 3 | AI risk register | 🔜 |
+| 3 | AI risk register | ✅ v0.1 |
 | 4 | Vendor questionnaire — questions to ask AI suppliers | 🔜 |
 | 5 | AI use policy — one-page staff policy | 🔜 |
 | 6 | Incident log — when AI goes wrong | 🔜 |
